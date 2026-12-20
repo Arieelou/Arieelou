@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Raphaël Ninona — Computer Science Student and Founder of Bynex" width="100%" />
+  <img src="./assets/profile-banner-upec.png" alt="Raphaël Ninona — Computer Science Student and Founder of Bynex" width="100%" />
 </p>
 
 <h3 align="center">Computer Science Student · Independent Developer · Entrepreneur</h3>
