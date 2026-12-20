@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Raphaël Ninona — Software Developer and Founder of Bynex</title>
+  <desc id="description">Modern dark navy banner with blue geometric circuit details and an RN monogram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="0.58" stop-color="#101e36"/>
+      <stop offset="1" stop-color="#0b1325"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#42d4ff"/>
+      <stop offset="1" stop-color="#2b63ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#2469ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2469ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#90b5fa" stroke-opacity=".065"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="298" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <ellipse cx="1065" cy="152" rx="370" ry="260" fill="url(#glow)"/>
+    <path d="M0 280H255L297 238H420" stroke="#3b82f6" stroke-opacity=".25" stroke-width="2" fill="none"/>
+    <path d="M772 -8L864 82H1200M1104 0L1146 42V118L1200 172" stroke="#5bd9ff" stroke-opacity=".26" stroke-width="2" fill="none"/>
+    <path d="M771 300L839 228H926M1044 300L1111 234H1200" stroke="#5bd9ff" stroke-opacity=".26" stroke-width="2" fill="none"/>
+    <circle cx="864" cy="82" r="5" fill="#42d4ff"/><circle cx="839" cy="228" r="5" fill="#2b63ff"/>
+    <rect x="58" y="55" width="54" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="58" y="103" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="650" letter-spacing="3.2" fill="#77c8ff">SOFTWARE DEVELOPMENT</text>
+    <text x="54" y="175" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="65" font-weight="800" letter-spacing="-2.6" fill="#f3f7ff">Raphaël Ninona</text>
+    <text x="58" y="214" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="450" fill="#a9bdd7">Computer Science Student · Founder of Bynex</text>
+    <path d="M58 249H381" stroke="#2b455e" stroke-width="1"/>
+    <text x="58" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="600" fill="#77c8ff">BYNEX.FR</text>
+    <rect x="939" y="48" width="199" height="199" rx="34" fill="#091525" stroke="#28568b" stroke-width="2"/>
+    <rect x="952" y="61" width="173" height="173" rx="25" fill="none" stroke="#42d4ff" stroke-opacity=".23"/>
+    <path d="M980 102H1027Q1055 102 1055 128Q1055 148 1032 152L1063 193H1038L1008 154H1003V193H980Z M1003 123V135H1023Q1032 135 1032 129Q1032 123 1023 123Z" fill="#e1efff" fill-rule="evenodd"/>
+    <path d="M1059 102H1080L1108 150V102H1130V193H1110L1081 145V193H1059Z" fill="url(#accent)"/>
+    <circle cx="939" cy="73" r="4" fill="#3ecbff"/><circle cx="1138" cy="222" r="4" fill="#2b63ff"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="none" stroke="#2a4667" stroke-width="2"/>
+</svg>
